@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Задание верстки</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="left">
+     <img src="bg.jpg" alt="картинка слева">
+    </div>
+    <div class="right">
+     <h1>
+        Get iintoo it today
+     </h1>
+     <h3>
+        There is no charge or obligation upon registration
+     </h3>
+     <br>
+     <span style="display: flex; gap: 60px;">
+  <a href="#"><button class="facebook"><img src="facebook.svg" alt="facebook" height="20px" width="50px">Register with facebook</button></a>
+  <a href="#"><button class="in"><img src="linkedin.svg" alt="IN" height="20px" width="50px">Register with Linkedin</button></a>
+     </span>
+     <br><br>
+     <hr>
+     <br><br>
+     <div>
+<form style="display: flex; gap: 60px;" method="get" action="../result">
+  <label class="input-label">
+    <span class="input-title">Email:</span>
+    <input
+      class="input"
+      type="email"
+      size="30"
+      name="email"
+    >
+  </label>
+
+  <label class="input-label">
+    <span class="input-title">Phone:</span>
+    <input
+      class="input"
+      type="tel"
+      size="30"
+      name="phone"
+    >
+  </label> 
+     </div>
+  <br><br>
+  <div>
+  <h2>What type investor are you?</h2>
+  <h4>select type of investor you are below</h4>
+  </div>
+  <br><br>
+  <div style="display: flex; gap: 60px;">
+<div>
+    <input type="radio" id="Individual" name="текст" value="Individual" checked />
+    <label for="Individual">Individual</label>
+  </div>
+
+  <div>
+    <input type="radio" id="Business" name="текст" value="Business" />
+    <label for="Business">Business</label>
+  </div>
+
+  <div>
+    <input type="radio" id="IRA" name="текст" value="IRA" />
+    <label for="IRA">IRA</label>
+  </div>
+
+  <div>
+    <input type="radio" id="Trust" name="текст" value="Trust" checked />
+    <label for="Trust">Trust</label>
+  </div>
+</div>
+<br><br><br><br>
+<div>
+    <input type="checkbox">i agree to the terms and receiving notifications from iintoo <a href="#">View full terms</a>
+</div>
+<br><br><br><br>
+<div>
+    <a href="#"><button  class="Account">Create Account</button></a>
+</div>
+    </div>
+</body>
+</html>
